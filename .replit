@@ -1,6 +1,0 @@
-run = "pip install -r requirements.txt && python3 -u main3.py"
-entrypoint = "main3.py"
-
-[[ports]]
-localPort = 8080
-externalPort = 80
