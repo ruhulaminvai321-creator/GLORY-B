@@ -1,0 +1,4 @@
+A1M VIP Folder Setup
+- First-run 4 confirmed guild bots gate enabled
+- Verbose logs enabled
+- Extra files: accounts.txt, a1m_setup_info.txt, sync_helper.sh
